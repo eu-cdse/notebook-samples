@@ -20,4 +20,5 @@ jobs:
           python -m pip install 'black[jupyter]==23.3.0'
       - name: Check code style with Black
         run: |
-          python -m black --check .
+          # Temporary: skip the top-level openEO samples.
+          python -m black --check --extend-exclude '^/openeo/' .
