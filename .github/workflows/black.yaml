@@ -10,9 +10,14 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v3
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          # Black 23.3.0's notebook support uses ast.Str, removed in Python 3.14.
+          python-version: '3.13'
       - name: Install black
         run: |
-          pip install black[jupyter]==23.3.0
+          python -m pip install 'black[jupyter]==23.3.0'
       - name: Check code style with Black
         run: |
-          black --check .
+          python -m black --check .

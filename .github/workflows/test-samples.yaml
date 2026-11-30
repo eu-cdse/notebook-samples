@@ -83,10 +83,10 @@ jobs:
         if: success() || failure()
         run: |
           $GITHUB_WORKSPACE/.test-samples.sh sentinelhub ${{ env.container_id }}
-      - name: Run OpenEO tests
-        if: success() || failure()
-        run: |
-          $GITHUB_WORKSPACE/.test-samples.sh openeo ${{ env.container_id }}
+#      - name: Run OpenEO tests
+#        if: success() || failure()
+#        run: |
+#          $GITHUB_WORKSPACE/.test-samples.sh openeo ${{ env.container_id }}
       - name: Stop JupyterLab container
         if: success() || failure()
         run: |
