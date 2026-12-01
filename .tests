@@ -18,3 +18,5 @@ sentinelhub/workshops/2025/BIDs_2025_Intro_to_SH_APIs.ipynb
 sentinelhub/workshops/2025/BIDs_2025_Intro_to_StatAPI.ipynb
 sentinelhub/data_integration/CLMS_data_with_Process_Statistical_APIs.ipynb
 openeo/python/10_getting-started/getting-started.ipynb
+openeo/python/20_data-discovery/proba-v/proba-v.ipynb
+openeo/python/40_machine-learning/random-forest-forest-fire/random-forest-inference-udp.ipynb
