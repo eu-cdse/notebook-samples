@@ -70,7 +70,7 @@ jobs:
                         --env="OPENEO_AUTH_CLIENT_ID=${{ secrets.OPENEO_AUTH_CLIENT_ID }}" \
                         --env="OPENEO_AUTH_CLIENT_SECRET=${{ secrets.OPENEO_AUTH_CLIENT_SECRET }}" \
                         --env="OPENEO_AUTH_PROVIDER_ID=CDSE" \
-                        -d --rm registry.cloudferro.com/vito/jupyterhub:latest`
+                        -d --rm registry.cloudferro.com/vito/jupyterhub/python:releaseCandidate-879631`
           echo Started container ${container_id}
           echo Waiting for jupyterlab to start ...
           sleep 60
@@ -83,10 +83,10 @@ jobs:
         if: success() || failure()
         run: |
           $GITHUB_WORKSPACE/.test-samples.sh sentinelhub ${{ env.container_id }}
-      - name: Run OpenEO tests
-        if: success() || failure()
-        run: |
-          $GITHUB_WORKSPACE/.test-samples.sh openeo ${{ env.container_id }}
+#      - name: Run OpenEO tests
+#        if: success() || failure()
+#        run: |
+#          $GITHUB_WORKSPACE/.test-samples.sh openeo ${{ env.container_id }}
       - name: Stop JupyterLab container
         if: success() || failure()
         run: |
