@@ -3,8 +3,8 @@
 This repository contains sample Jupyter notebooks for the Copernicus Data Space Ecosystem.
 
 Notebooks are grouped per kernel: `sentinelhub`, `openeo` and `geo`. The `openeo/` directory is a Git submodule, where we pull
-the samples from the [openEO sample notebooks repository](https://github.com/Open-EO/openeo-community-examples.git).
-
+the samples from the [openEO sample notebooks repository](https://github.com/Open-EO/openeo-community-examples.git). This sample
+repository is quite large, so it could take some time to pull everything (about a minute).
 To clone all samples, including openEO:
 
 ```bash
