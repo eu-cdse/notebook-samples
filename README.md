@@ -2,7 +2,8 @@
 
 This repository contains sample Jupyter notebooks for the Copernicus Data Space Ecosystem.
 
-Notebooks are grouped per kernel: `sentinelhub`, `openeo` and `geo`. The `openeo/` directory is a Git submodule.
+Notebooks are grouped per kernel: `sentinelhub`, `openeo` and `geo`. The `openeo/` directory is a Git submodule, where we pull
+the samples from the [openEO sample notebooks repository](https://github.com/Open-EO/openeo-community-examples.git).
 
 To clone all samples, including openEO:
 
@@ -18,6 +19,17 @@ git submodule update --init --recursive
 
 
 ## Contributor tips
+
+### (New) Updating the openEO submodule
+
+To pin the latest commit from openEO's default branch, run from the repository root:
+
+```bash
+# First clone the repository with the submodule if you haven't done so yet (see above)
+# Update the submodule to the latest commit from the default branch (usually main or master)
+git submodule update --remote openeo
+```
+
 
 ### Pull request checklist
 
@@ -83,15 +95,6 @@ to automatically run code checks and apply formatting tweaks before each commit.
         pre-commit install
 
 The pre-commit hooks will now run automatically before each commit, checking the code for any style violations and automatically formatting it if needed.
-
-### Updating the openEO submodule
-
-To pin the latest commit from openEO's default branch, run from the repository root:
-
-```bash
-git submodule update --init --remote openeo
-git commit -m "Update openEO submodule" -- openeo
-```
 
 ### Other best practices
 When S3 credentials are needed for your notebook to access data from CDSE, try to use the CDSE_S3_ACCESS_KEY and CDSE_S3_SECRET_KEY environment variables for authentication when possible. This not only makes it clearer for users that they need to set up these environment variables before running the notebook, but also improves transparency on where and how credentials are used in the code.
