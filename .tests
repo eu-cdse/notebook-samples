@@ -1,0 +1,17 @@
+geo/odata_search_product_footprints.ipynb
+geo/odata_basics.ipynb
+geo/stac_ndvi.ipynb
+geo/stac_filter_prague.ipynb
+sentinelhub/getting_started/data_download_process_request.ipynb
+sentinelhub/use_cases/ice_monitoring.ipynb
+sentinelhub/use_cases/air_pollution_statistics.ipynb
+sentinelhub/getting_started/introduction_to_SH_APIs.ipynb
+sentinelhub/use_cases/deforestation_monitoring_with_xarray.ipynb
+sentinelhub/getting_started/cloudless_process_api.ipynb
+sentinelhub/getting_started/from_browser_to_jupyter.ipynb
+sentinelhub/workshops/2025/BIDs_2025_multitemporal_analysis_CLMS_data.ipynb
+sentinelhub/workshops/2025/BIDs_2025_Intro_to_SH_APIs.ipynb
+sentinelhub/workshops/2025/BIDs_2025_Intro_to_StatAPI.ipynb
+sentinelhub/data_integration/CLMS_data_with_Process_Statistical_APIs.ipynb
+openeo/python/10_getting-started/getting-started.ipynb
+openeo/python/20_data-discovery/proba-v/proba-v.ipynb
