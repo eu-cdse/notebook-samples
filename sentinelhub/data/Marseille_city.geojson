@@ -1,0 +1,30 @@
+{
+  "type": "FeatureCollection",
+  "name": "Marseille_city",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [5.326996430653356, 43.366993075971024],
+            [5.442584520349699, 43.371149497004623],
+            [5.435657151960363, 43.260707452397497],
+            [5.333330024609320, 43.266051422297842],
+            [5.326996430653356, 43.366993075971024]
+          ]
+        ]
+      }
+    }
+  ]
+}
